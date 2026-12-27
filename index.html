@@ -1,18 +1,429 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Закрывающий тег</title>
-    <link rel="stylesheet" href="./fonts/fonts.css" />
-    <link rel="stylesheet" href="./styles/variables.css" />
-    <link rel="stylesheet" href="./styles/globals.css" />
-    <link rel="stylesheet" href="./styles/style.css" />
-    <link rel="stylesheet" href="./styles/animations.css" />
+    <link rel="icon" href="./images/favicon.ico" sizes="any">
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png">
+    <link rel="stylesheet" href="./fonts/fonts.css">
+    <link rel="stylesheet" href="./styles/variables.css">
+    <link rel="stylesheet" href="./styles/globals.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/animations.css">
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header content-width">
+      <p class="header__logo" aria-hidden="true">&lt;/HTML&gt;</p>
+      <h1 class="header__title">Закрывающий тег</h1>
+    </header>
+    <main class="journal content-width">
+      <ul class="card-list">
+        <li>
+          <article class="card">
+            <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+            <div class="card__media">
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="./images/camper-384.webp 384w, ./images/camper-768.webp 768w"
+                  sizes="(width <= 375px) 100vw, (width >= 1440px) 696px, calc(256.56px + 30.52vw)"
+                >
+                <img
+                  class="card__image card__image--start"
+                  src="./images/camper.jpg"
+                  width="768"
+                  height="768"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Кемпер в открытом поле на фоне гор на закате"
+               >
+              </picture>
+              <span class="card__label">Поехали</span>
+            </div>
+            <div class="card__body">
+              <p>Написал заголовок, открыл файл в браузере и увидел его на странице. Всё получилось с первого раза. Потом добавил фото, а оно заняло весь экран. Пришлось гуглить, как его уменьшить.</p>
+              <p>Весь вечер менял мелочи и обновлял страницу. Затянуло.</p>
+              <div class="card__actions">
+                <button
+                  class="card__icon-button"
+                  type="button"
+                  aria-label="Нравится"
+                  aria-pressed="false"
+                >
+                  <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                    <g class="heart">
+                      <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" />
+                      <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" />
+                      <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" />
+                    </g>
+                    <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button" lang="en">
+                  <span class="button__text">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h2 class="card__title">1 спринт: С чистого листа</h2>
+            <div class="card__media">
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="./images/forest-path-384.webp 384w, ./images/forest-path-768.webp 768w"
+                  sizes="(width <= 375px) 100vw, (width >= 1440px) 696px, calc(256.56px + 30.52vw)"
+                >
+                <img
+                  class="card__image card__image--blank"
+                  src="./images/forest-path.jpg"
+                  width="768"
+                  height="768"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Тропа уходит вглубь туманного леса"
+               >
+              </picture>
+              <span class="card__label">Первый шаг</span>
+            </div>
+            <div class="card__body">
+              <p>В тренажёре всегда было понятно, что делать дальше. А тут дали целый макет. Я посмотрел на него и завис. Вроде понимаю, где текст и где картинки, но как собрать всё вместе? В итоге начал с шапки. Там хотя бы было понятно, где должен быть заголовок.</p>
+              <p>С шапкой провозился дольше, чем думал. Зато дальше пошло проще.</p>
+              <div class="card__actions">
+                <button
+                  class="card__icon-button"
+                  type="button"
+                  aria-label="Нравится"
+                  aria-pressed="false"
+                >
+                  <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                    <g class="heart">
+                      <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" />
+                      <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" />
+                      <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" />
+                    </g>
+                    <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button" lang="en">
+                  <span class="button__text">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h2 class="card__title">1 спринт: А если не получится?</h2>
+            <div class="card__media">
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="./images/notebooks-384.webp 384w, ./images/notebooks-768.webp 768w"
+                  sizes="(width <= 375px) 100vw, (width >= 1440px) 696px, calc(256.56px + 30.52vw)"
+                >
+                <img
+                  class="card__image card__image--first-project"
+                  src="./images/notebooks.jpg"
+                  width="768"
+                  height="768"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Блокноты, ручка и чашка кофе на столе"
+               >
+              </picture>
+              <span class="card__label">Получилось</span>
+            </div>
+            <div class="card__body">
+              <p>Перед сдачей я несколько раз проверил одну и ту же страницу. Казалось, что точно пропустил ошибку. В итоге отправил и выдохнул. Теперь у меня была целая страница, которую не стыдно показать.</p>
+              <p>Следующий макет открыл уже без паники.</p>
+              <div class="card__actions">
+                <button
+                  class="card__icon-button"
+                  type="button"
+                  aria-label="Нравится"
+                  aria-pressed="false"
+                >
+                  <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                    <g class="heart">
+                      <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" />
+                      <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" />
+                      <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" />
+                    </g>
+                    <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button" lang="en">
+                  <span class="button__text">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+            <div class="card__media">
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="./images/footbridge-384.webp 384w, ./images/footbridge-768.webp 768w"
+                  sizes="(width <= 375px) 100vw, (width >= 1440px) 696px, calc(256.56px + 30.52vw)"
+                >
+                <img
+                  class="card__image card__image--ideal"
+                  src="./images/footbridge.jpg"
+                  width="768"
+                  height="768"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Узкий подвесной мост среди деревьев"
+               >
+              </picture>
+              <span class="card__label">Пара пикселей</span>
+            </div>
+            <div class="card__body">
+              <p>Долго двигал заголовок на пару пикселей. Уже обрадовался, что совпало, и открыл сайт на телефоне. А там кнопка за краем экрана. Пока её чинил, пришлось переделать весь блок, в том числе тот самый заголовок.</p>
+              <p>Теперь проверяю страницу на телефоне раньше.</p>
+              <div class="card__actions">
+                <button
+                  class="card__icon-button"
+                  type="button"
+                  aria-label="Нравится"
+                  aria-pressed="false"
+                >
+                  <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                    <g class="heart">
+                      <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" />
+                      <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" />
+                      <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" />
+                    </g>
+                    <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button" lang="en">
+                  <span class="button__text">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+            <div class="card__media">
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="./images/night-windows-384.webp 384w, ./images/night-windows-768.webp 768w"
+                  sizes="(width <= 375px) 100vw, (width >= 1440px) 696px, calc(256.56px + 30.52vw)"
+                >
+                <img
+                  class="card__image card__image--support"
+                  src="./images/night-windows.jpg"
+                  width="768"
+                  height="768"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Свет в окнах многоэтажного дома ночью"
+               >
+              </picture>
+              <span class="card__label">Выручили</span>
+            </div>
+            <div class="card__body">
+              <p>Застрял на отступе. Менял его у одного блока, а на странице ничего не происходило. Скинул скрин и кусок кода. Мне подсказали посмотреть на соседний блок. Отступ оказался там. Сам бы ещё долго крутил одно и то же число.</p>
+              <p>Хорошо, что спросил. Собирался уже оставить как есть.</p>
+              <div class="card__actions">
+                <button
+                  class="card__icon-button"
+                  type="button"
+                  aria-label="Нравится"
+                  aria-pressed="false"
+                >
+                  <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                    <g class="heart">
+                      <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" />
+                      <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" />
+                      <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" />
+                    </g>
+                    <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button" lang="en">
+                  <span class="button__text">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+            <div class="card__media">
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="./images/workspace-384.webp 384w, ./images/workspace-768.webp 768w"
+                  sizes="(width <= 375px) 100vw, (width >= 1440px) 696px, calc(256.56px + 30.52vw)"
+                >
+                <img
+                  class="card__image card__image--strategy"
+                  src="./images/workspace.jpg"
+                  width="768"
+                  height="768"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Монитор и клавиатура на рабочем столе с цветной подсветкой"
+               >
+              </picture>
+              <span class="card__label">Попробую иначе</span>
+            </div>
+            <div class="card__body">
+              <p>Пробовал поставить две кнопки рядом. Одна была выше другой, и я не понимал почему. Перенёс обе в пустой файл. Там стало видно, что текст на одной кнопке встал в две строки.</p>
+              <p>Теперь иногда так и проверяю, отдельно от всей страницы.</p>
+              <div class="card__actions">
+                <button
+                  class="card__icon-button"
+                  type="button"
+                  aria-label="Нравится"
+                  aria-pressed="false"
+                >
+                  <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                    <g class="heart">
+                      <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" />
+                      <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" />
+                      <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" />
+                    </g>
+                    <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button" lang="en">
+                  <span class="button__text">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+            <div class="card__media">
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="./images/night-sky-384.webp 384w, ./images/night-sky-768.webp 768w"
+                  sizes="(width <= 375px) 100vw, (width >= 1440px) 696px, calc(256.56px + 30.52vw)"
+                >
+                <img
+                  class="card__image card__image--pause"
+                  src="./images/night-sky.jpg"
+                  width="768"
+                  height="768"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Млечный Путь над силуэтами деревьев в Скалистых горах"
+               >
+              </picture>
+              <span class="card__label">Передышка</span>
+            </div>
+            <div class="card__body">
+              <p>Иногда вечером сижу над задачей и начинаю менять всё подряд. Пробую одно правило, потом второе, а через пять минут уже не помню, с чего начал. Вот тут обычно пора закрывать ноутбук.</p>
+              <p>Утром открываю проект, и проблема уже не кажется такой большой.</p>
+              <div class="card__actions">
+                <button
+                  class="card__icon-button"
+                  type="button"
+                  aria-label="Нравится"
+                  aria-pressed="false"
+                >
+                  <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                    <g class="heart">
+                      <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" />
+                      <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" />
+                      <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" />
+                    </g>
+                    <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button" lang="en">
+                  <span class="button__text">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h2 class="card__title">«Сейчас я здесь»</h2>
+            <div class="card__media">
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="./images/mountain-road-384.webp 384w, ./images/mountain-road-768.webp 768w"
+                  sizes="(width <= 375px) 100vw, (width >= 1440px) 696px, calc(256.56px + 30.52vw)"
+                >
+                <img
+                  class="card__image card__image--here"
+                  src="./images/mountain-road.jpg"
+                  width="768"
+                  height="768"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Дорога к кемпингу у скал национального парка Зайон на закате"
+               >
+              </picture>
+              <span class="card__label">Что дальше</span>
+            </div>
+            <div class="card__body">
+              <p>Сейчас уже могу взять макет и собрать страницу сам. Если блок съехал, обычно хотя бы знаю, куда смотреть. А ещё поймал себя на том, что даже на чужих сайтах теперь замечаю, куда прячется меню на телефоне и как меняется кнопка при наведении.</p>
+              <p>С JavaScript пока сложнее. Хочу понять, как сделать так, чтобы лайки оставались после обновления страницы.</p>
+              <div class="card__actions">
+                <button
+                  class="card__icon-button"
+                  type="button"
+                  aria-label="Нравится"
+                  aria-pressed="false"
+                >
+                  <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                    <g class="heart">
+                      <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" />
+                      <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" />
+                      <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" />
+                    </g>
+                    <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" />
+                  </svg>
+                </button>
+                <button class="button card__like-button" type="button" lang="en">
+                  <span class="button__text">Like</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </li>
+      </ul>
+      <button class="button save-button" type="button" aria-haspopup="dialog">
+        <svg class="button__icon" viewBox="0 0 28 28" aria-hidden="true">
+          <use href="./svg/floppy.svg#floppy" />
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+      <dialog class="dialog" aria-labelledby="save-dialog-title">
+        <svg class="dialog__icon" viewBox="0 0 28 28" aria-hidden="true">
+          <use href="./svg/floppy.svg#floppy" />
+        </svg>
+        <p id="save-dialog-title">Вставьте дискету, чтобы продолжить</p>
+        <form class="dialog__form" method="dialog">
+          <button class="button dialog__button" type="submit" autofocus>
+            <span class="button__text">ОК</span>
+          </button>
+        </form>
+      </dialog>
+    </main>
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>
